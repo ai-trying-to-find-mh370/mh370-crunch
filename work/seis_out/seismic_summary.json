@@ -1,0 +1,29 @@
+{
+ "AIS": {
+  "t_start": "21:59:26.75",
+  "t_end": "03:00:20.75",
+  "fs": 20,
+  "n_picks": 6,
+  "pick_rate_per_hour": 1.49,
+  "picks_0015_0045": [],
+  "polarisation": [],
+  "all_pick_az_hilbertZ": [
+   332.4,
+   6.5,
+   295.0,
+   100.6,
+   20.8,
+   31.0
+  ]
+ },
+ "PAF": {
+  "t_start": "21:59:39.95",
+  "t_end": "03:00:16.60",
+  "fs": 20,
+  "n_picks": 0,
+  "pick_rate_per_hour": 0.0,
+  "picks_0015_0045": [],
+  "polarisation": [],
+  "all_pick_az_hilbertZ": []
+ }
+}

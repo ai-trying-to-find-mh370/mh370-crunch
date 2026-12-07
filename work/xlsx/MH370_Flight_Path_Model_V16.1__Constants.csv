@@ -1,0 +1,71 @@
+"Perth
+Latitude","Perth
+Longitude",,,,,"Perth
+Altitude
+(feet)",,,,"Perth
+WGS84
+N
+(km)","Perth
+WGS84
+x
+(km)","Perth
+WGS84
+y
+(km)","Perth
+WGS84
+z
+(km)"
+-31.80463889,115.8874444,,,,,150.91864,,,,6384.075026771242,-2368.818369091002,4881.110798933750,-3342.065184538585
+"Satellite
+Reference
+Latitude","Satellite
+Reference
+Longitude","Satellite
+Reference
+x","Satellite
+Reference
+y","Satellite
+Reference
+z","Satellite Radius
+at Lat 0.0
+(km)","Satellite
+Altitude
+MSL
+(km)","Satellite
+Rx
+(km)","Satellite
+Ry
+(km)","Satellite
+Rz
+(km)","Satellite
+R
+(km)","Earth Radius
+at Lat -0.0
+(km)",Inclination,
+0,64.5,0.4305110968082952,0.9025852843498605,0,42186.932,35808.795,18161.942366296968,38077.304015068228,0,42186.931999999993,6378.137,0,
+,,,,,,,18161.942366296968,38077.304015068228,230.1,42187.559512048378,,0.3125003742482697,
+,,,,,,,18161.942366296968,38077.304015068228,460.2,42189.441992193068,,0.6249542728609858,
+,,,,,,46,,,,,,,
+"Speed of Light
+(km/sec)",e,,,,,,,,,,,,
+299792.458,0.0818191908426215,,,,,1.638755735838021,,,,,,,
+,,,,,,,,,,,,,
+"Burum
+Latitude","Burum
+Longitude","Burum
+rx","Burum
+ry","Burum
+rz","Earth Radius
+at Lat 53.3
+(km)","Burum
+Altitude
+(feet)","Burum
+Rx
+(km)","Burum
+Ry
+(km)","Burum
+Rz
+(km)",,,,
+53.284285,6.214551,0.5943318004076348,0.0647178188062494,0.8016116983634788,6364.365062,9.84,3782.547544981812,413.0407453541572,5101.875381170162,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,

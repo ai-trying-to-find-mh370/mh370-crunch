@@ -1,0 +1,7 @@
+# Original third-party documents are not redistributed; only their text transcriptions are.
+/data/*
+!/data/text/
+
+# Local environment and caches
+/.venv/
+__pycache__/
